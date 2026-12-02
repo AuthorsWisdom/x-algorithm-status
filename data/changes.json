@@ -138,5 +138,12 @@
     "name": "ShareViaCopyLinkWeight",
     "from": 0,
     "to": 20
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "134239e",
+    "name": "NotInterestedWeight",
+    "from": -53.07,
+    "to": -55.72
   }
 ]
