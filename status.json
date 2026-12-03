@@ -1,19 +1,10 @@
 {
-  "checked_at": "2026-12-02T09:57:42.565Z",
-  "label": "DEC 2, 2026",
-  "commit": "134239e",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/134239ebb5283c0bc824e76800ceb1e2a0a092ec",
-  "sync": "2026-12-01T16:00:28Z",
-  "headline_moved": [
-    {
-      "date": "2026-12-02",
-      "commit": "134239e",
-      "name": "NotInterestedWeight",
-      "from": -53.07,
-      "to": -55.72,
-      "label": "Not interested"
-    }
-  ],
+  "checked_at": "2026-12-03T14:19:30.636Z",
+  "label": "DEC 3, 2026",
+  "commit": "f8902ae",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/f8902ae4badffed982cf2fabc7fbbf27123c8a96",
+  "sync": "2026-12-02T16:00:30Z",
+  "headline_moved": [],
   "helps": [
     {
       "name": "ShareViaCopyLinkWeight",

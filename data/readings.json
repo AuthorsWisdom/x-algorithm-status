@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-02T09:57:42.565Z",
-  "sync": "2026-12-01T16:00:28Z",
-  "commit": "134239e",
-  "commit_date": "2026-12-02",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/134239ebb5283c0bc824e76800ceb1e2a0a092ec",
+  "read_at": "2026-12-03T14:19:30.636Z",
+  "sync": "2026-12-02T16:00:30Z",
+  "commit": "f8902ae",
+  "commit_date": "2026-12-03",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/f8902ae4badffed982cf2fabc7fbbf27123c8a96",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -216,6 +216,10 @@
     "EnableHomeExcursionScores": {
       "key": "rust_home_mixer_enable_home_excursion_scores",
       "value": true
+    },
+    "VMRankerContinuousIndices": {
+      "key": "rust_home_mixer_vm_ranker_continuous_indices",
+      "value": "vec![]"
     },
     "EnablePageLogging": {
       "key": "rust_home_mixer_enable_page_logging",
@@ -645,6 +649,10 @@
       "key": "rust_home_mixer_enable_user_signup_time",
       "value": true
     },
+    "PhoenixRequestCacheFollowedUsersSize": {
+      "key": "rust_home_mixer_phoenix_request_cache_followed_users_size",
+      "value": 0
+    },
     "EnableUserInstalledAppsV2": {
       "key": "rust_home_mixer_enable_user_installed_apps_v2",
       "value": false
@@ -728,6 +736,10 @@
     "EnableExtendedPostEngagementCounts": {
       "key": "rust_home_mixer_enable_extended_post_engagement_counts",
       "value": true
+    },
+    "EnableImmersiveEngagementCounts": {
+      "key": "rust_home_mixer_enable_immersive_engagement_counts",
+      "value": false
     },
     "EnableSemanticIdHydration": {
       "key": "rust_home_mixer_enable_semantic_id_hydration",
