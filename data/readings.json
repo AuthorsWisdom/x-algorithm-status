@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-03T14:19:30.636Z",
-  "sync": "2026-12-02T16:00:30Z",
-  "commit": "f8902ae",
-  "commit_date": "2026-12-03",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/f8902ae4badffed982cf2fabc7fbbf27123c8a96",
+  "read_at": "2026-12-04T20:12:24.073Z",
+  "sync": "2026-12-03T16:00:37Z",
+  "commit": "e7afa63",
+  "commit_date": "2026-12-04",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/e7afa63da5c74739873b29ba8eda293a731f5d78",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -67,11 +67,15 @@
     },
     "ShadowTrafficPhoenixClusterRates": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_rates",
-      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
+      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterAggregationTypes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_aggregation_types",
       "value": "vec![\"Experiment16Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION\".to_string()]"
+    },
+    "ShadowTrafficPhoenixClusterFollowedUsersSizes": {
+      "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_followed_users_sizes",
+      "value": "vec![]"
     },
     "ShadowTrafficDefaultPercent": {
       "key": "rust_home_mixer_shadow_traffic_default_percent",
@@ -111,7 +115,7 @@
     },
     "UserActionsClusterId": {
       "key": "rust_home_mixer_user_actions_cluster_id",
-      "value": "\"Fou\""
+      "value": "\"\""
     },
     "PhoenixAggregationType": {
       "key": "rust_home_mixer_phoenix_aggregation_type",
@@ -653,6 +657,10 @@
       "key": "rust_home_mixer_phoenix_request_cache_followed_users_size",
       "value": 0
     },
+    "PhoenixRankerFollowedUsersSize": {
+      "key": "rust_home_mixer_phoenix_ranker_followed_users_size",
+      "value": 0
+    },
     "EnableUserInstalledAppsV2": {
       "key": "rust_home_mixer_enable_user_installed_apps_v2",
       "value": false
@@ -716,6 +724,10 @@
     "NewUserSoftNsfwFilterMaxScoringSeqLength": {
       "key": "rust_home_mixer_new_user_soft_nsfw_filter_max_scoring_seq_length",
       "value": 100
+    },
+    "EnableNonNsfwConsumerSoftNsfwFilter": {
+      "key": "rust_home_mixer_enable_non_nsfw_consumer_soft_nsfw_filter",
+      "value": false
     },
     "NewUserMinEngagementFilterMaxResurrectionAgeSecs": {
       "key": "rust_home_mixer_new_user_min_engagement_filter_max_resurrection_age_secs",
@@ -840,10 +852,6 @@
     "AdsOnlyTimelineViewerIds": {
       "key": "rust_home_mixer_ads_only_timeline_viewer_ids",
       "value": "vec![]"
-    },
-    "UseXdsForUas": {
-      "key": "rust_home_mixer_use_xds_for_uas",
-      "value": true
     },
     "UasSourceDataType": {
       "key": "rust_home_mixer_uas_source_data_type",
