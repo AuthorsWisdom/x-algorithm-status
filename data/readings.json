@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-04T20:12:24.073Z",
-  "sync": "2026-12-03T16:00:37Z",
-  "commit": "e7afa63",
-  "commit_date": "2026-12-04",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/e7afa63da5c74739873b29ba8eda293a731f5d78",
+  "read_at": "2026-12-05T19:45:06.366Z",
+  "sync": "2026-12-04T16:00:31Z",
+  "commit": "e19d150",
+  "commit_date": "2026-12-05",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/e19d150d054046b0df526ebd21ac50d818167626",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -75,7 +75,7 @@
     },
     "ShadowTrafficPhoenixClusterFollowedUsersSizes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_followed_users_sizes",
-      "value": "vec![]"
+      "value": "vec![\"Experiment7Fou:768\".to_string()]"
     },
     "ShadowTrafficDefaultPercent": {
       "key": "rust_home_mixer_shadow_traffic_default_percent",
@@ -751,7 +751,7 @@
     },
     "EnableImmersiveEngagementCounts": {
       "key": "rust_home_mixer_enable_immersive_engagement_counts",
-      "value": false
+      "value": true
     },
     "EnableSemanticIdHydration": {
       "key": "rust_home_mixer_enable_semantic_id_hydration",
@@ -867,6 +867,10 @@
     },
     "EnableAdAdjacentServedFilter": {
       "key": "rust_home_mixer_enable_ad_adjacent_served_filter",
+      "value": false
+    },
+    "EnableOrganicSameAuthorAdFilter": {
+      "key": "rust_home_mixer_enable_organic_same_author_ad_filter",
       "value": false
     },
     "EnableServedFilterAllRequests": {
@@ -1040,6 +1044,18 @@
     "VideoCarouselSeeLessOftenHideHours": {
       "key": "rust_home_mixer_video_carousel_see_less_often_hide_hours",
       "value": 72
+    },
+    "VideoCarouselBackoffIgnoredCount": {
+      "key": "rust_home_mixer_video_carousel_backoff_ignored_count",
+      "value": 0
+    },
+    "VideoCarouselBackoffMinutes": {
+      "key": "rust_home_mixer_video_carousel_backoff_minutes",
+      "value": 240
+    },
+    "VideoCarouselBackoffViewsSinceMs": {
+      "key": "rust_home_mixer_video_carousel_backoff_views_since_ms",
+      "value": 0
     },
     "EnableVideoCarouselAuthorDedupe": {
       "key": "rust_home_mixer_enable_video_carousel_author_dedupe",
