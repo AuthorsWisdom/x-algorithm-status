@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-08T22:55:31.309Z",
-  "sync": "2026-12-07T16:00:33Z",
-  "commit": "c0101e4",
-  "commit_date": "2026-12-08",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/c0101e4d732a6dd950a7eddcb428405a01565365",
+  "read_at": "2026-12-10T02:07:12.782Z",
+  "sync": "2026-12-09T00:49:33Z",
+  "commit": "b69f594",
+  "commit_date": "2026-12-09",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/b69f594d9f89fbf80c45f57fc27737135c07f450",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -67,7 +67,7 @@
     },
     "ShadowTrafficPhoenixClusterRates": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_rates",
-      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
+      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterAggregationTypes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_aggregation_types",
@@ -735,7 +735,7 @@
     },
     "EnableNonNsfwConsumerSoftNsfwFilter": {
       "key": "rust_home_mixer_enable_non_nsfw_consumer_soft_nsfw_filter",
-      "value": true
+      "value": false
     },
     "NewUserMinEngagementFilterMaxResurrectionAgeSecs": {
       "key": "rust_home_mixer_new_user_min_engagement_filter_max_resurrection_age_secs",
@@ -829,6 +829,10 @@
       "key": "rust_home_mixer_ads_user_state_spacing",
       "value": "vec![]"
     },
+    "AdsUserStateFirstAdAfterPosts": {
+      "key": "rust_home_mixer_ads_user_state_first_ad_after_posts",
+      "value": "vec![]"
+    },
     "AdsPageScoreKeepPct": {
       "key": "rust_home_mixer_ads_page_score_keep_pct",
       "value": "vec![]"
@@ -852,6 +856,14 @@
     "AdsUserLoadEvenSpread": {
       "key": "rust_home_mixer_ads_user_load_even_spread",
       "value": false
+    },
+    "AdsTopFirstAdAfterPosts": {
+      "key": "rust_home_mixer_ads_top_first_ad_after_posts",
+      "value": 0
+    },
+    "AdsLaterKeepPct": {
+      "key": "rust_home_mixer_ads_later_keep_pct",
+      "value": 100
     },
     "EnableAdsOnlyTimeline": {
       "key": "rust_home_mixer_enable_ads_only_timeline",
@@ -1065,9 +1077,9 @@
       "key": "rust_home_mixer_video_carousel_tapper_fatigue_minutes",
       "value": 0
     },
-    "VideoCarouselBackoffViewsSinceMs": {
-      "key": "rust_home_mixer_video_carousel_backoff_views_since_ms",
-      "value": 0
+    "VideoCarouselBackoffScheduleMinutes": {
+      "key": "rust_home_mixer_video_carousel_backoff_schedule_minutes",
+      "value": "vec![]"
     },
     "EnableVideoCarouselAuthorDedupe": {
       "key": "rust_home_mixer_enable_video_carousel_author_dedupe",
