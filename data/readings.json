@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-10T02:07:12.782Z",
-  "sync": "2026-12-09T00:49:33Z",
-  "commit": "b69f594",
-  "commit_date": "2026-12-09",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/b69f594d9f89fbf80c45f57fc27737135c07f450",
+  "read_at": "2026-12-11T05:06:47.471Z",
+  "sync": "2026-12-10T16:00:53Z",
+  "commit": "0045f53",
+  "commit_date": "2026-12-11",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/0045f531483f4797cfba9f326aa1faec5931761d",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -495,7 +495,7 @@
     },
     "VMRankerSendContentDedupInputs": {
       "key": "rust_home_mixer_vm_ranker_send_content_dedup_inputs",
-      "value": false
+      "value": true
     },
     "VMRankerDppHistoryMaxItems": {
       "key": "rust_home_mixer_vm_ranker_dpp_history_max_items",
@@ -571,6 +571,10 @@
     },
     "SkipCachedPostsOnExplicitRefresh": {
       "key": "rust_home_mixer_skip_cached_posts_on_explicit_refresh",
+      "value": false
+    },
+    "RescoreCachedPostsOnExplicitRefresh": {
+      "key": "rust_home_mixer_rescore_cached_posts_on_explicit_refresh",
       "value": false
     },
     "EnableUnderTheHood": {
@@ -1063,7 +1067,7 @@
     },
     "VideoCarouselSeeLessOftenHideHours": {
       "key": "rust_home_mixer_video_carousel_see_less_often_hide_hours",
-      "value": 72
+      "value": 720
     },
     "VideoCarouselBackoffIgnoredCount": {
       "key": "rust_home_mixer_video_carousel_backoff_ignored_count",
@@ -1095,7 +1099,7 @@
     },
     "VideoCarouselEmbeddingDedupeThreshold": {
       "key": "rust_home_mixer_video_carousel_embedding_dedupe_threshold",
-      "value": 0.72
+      "value": 0.75
     },
     "EnableVideoCarouselCtrModel": {
       "key": "rust_home_mixer_enable_video_carousel_ctr_model",
@@ -1107,7 +1111,7 @@
     },
     "VideoCarouselEmbeddingVersion": {
       "key": "rust_home_mixer_video_carousel_embedding_version",
-      "value": "\"v8_search_1\""
+      "value": "\"v8_search_video_1\""
     },
     "EnableVideoCarouselHighRiskFilter": {
       "key": "rust_home_mixer_enable_video_carousel_high_risk_filter",
