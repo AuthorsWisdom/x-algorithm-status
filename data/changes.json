@@ -145,5 +145,19 @@
     "name": "NotInterestedWeight",
     "from": -53.07,
     "to": -55.72
+  },
+  {
+    "date": "2026-12-15",
+    "commit": "613091d",
+    "name": "NotInterestedWeight",
+    "from": -55.72,
+    "to": -61.8
+  },
+  {
+    "date": "2026-12-15",
+    "commit": "613091d",
+    "name": "QuoteWeight",
+    "from": 5,
+    "to": 7
   }
 ]

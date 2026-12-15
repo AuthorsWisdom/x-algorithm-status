@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-14T03:02:37.000Z",
-  "sync": "2026-12-10T16:00:53Z",
-  "commit": "0045f53",
-  "commit_date": "2026-12-11",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/0045f531483f4797cfba9f326aa1faec5931761d",
+  "read_at": "2026-12-15T09:18:58.351Z",
+  "sync": "2026-12-14T16:00:36Z",
+  "commit": "613091d",
+  "commit_date": "2026-12-15",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/613091db2800fe843e3a3957eb3edf44e71215aa",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -67,7 +67,7 @@
     },
     "ShadowTrafficPhoenixClusterRates": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_rates",
-      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
+      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment9Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterAggregationTypes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_aggregation_types",
@@ -367,7 +367,7 @@
     },
     "QuoteWeight": {
       "key": "rust_home_mixer_quote_weight",
-      "value": 5
+      "value": 7
     },
     "QuotedClickWeight": {
       "key": "rust_home_mixer_quoted_click_weight",
@@ -387,7 +387,7 @@
     },
     "PostVideoWeight": {
       "key": "rust_home_mixer_post_video_weight",
-      "value": 0
+      "value": 25
     },
     "GrokAnalyzeWeight": {
       "key": "rust_home_mixer_grok_analyze_weight",
@@ -407,7 +407,7 @@
     },
     "NotInterestedWeight": {
       "key": "rust_home_mixer_not_interested_weight",
-      "value": -55.72
+      "value": -61.8
     },
     "BlockAuthorWeight": {
       "key": "rust_home_mixer_block_author_weight",
@@ -573,8 +573,8 @@
       "key": "rust_home_mixer_skip_cached_posts_on_explicit_refresh",
       "value": false
     },
-    "RescoreCachedPostsOnExplicitRefresh": {
-      "key": "rust_home_mixer_rescore_cached_posts_on_explicit_refresh",
+    "RescoreCachedPostsAlways": {
+      "key": "rust_home_mixer_rescore_cached_posts_always",
       "value": false
     },
     "EnableUnderTheHood": {
@@ -591,6 +591,14 @@
     },
     "EnableUnderTheHoodLimit": {
       "key": "rust_home_mixer_enable_under_the_hood_limit",
+      "value": false
+    },
+    "EnablePostHeadsCard": {
+      "key": "rust_home_mixer_enable_post_heads_card",
+      "value": false
+    },
+    "EnableExactPostHeads": {
+      "key": "rust_home_mixer_enable_exact_post_heads",
       "value": false
     },
     "MaxPostsToCache": {
@@ -765,6 +773,10 @@
       "key": "rust_home_mixer_enable_immersive_engagement_counts",
       "value": true
     },
+    "PhoenixAuthorCountsClusters": {
+      "key": "rust_home_mixer_phoenix_author_counts_clusters",
+      "value": "vec![\"Experiment12Fou\".to_string(), \"Experiment5Fou\".to_string()]"
+    },
     "EnableSemanticIdHydration": {
       "key": "rust_home_mixer_enable_semantic_id_hydration",
       "value": true
@@ -808,6 +820,10 @@
     "EnableAdsAuthorBrandSafetyFallback": {
       "key": "rust_home_mixer_ads_bs_author_fallback_enabled",
       "value": true
+    },
+    "EnableAdsBrandSafetySfaScore": {
+      "key": "rust_home_mixer_ads_bs_sfa_score_enabled",
+      "value": false
     },
     "AdsTimeGapTSec": {
       "key": "rust_home_mixer_ads_time_gap_t_sec",
@@ -883,7 +899,7 @@
     },
     "MaxSeqLengthScoring": {
       "key": "rust_home_mixer_max_seq_length_scoring",
-      "value": 1024
+      "value": 2048
     },
     "MaxSeqLengthRetrieval": {
       "key": "rust_home_mixer_max_seq_length_retrieval",

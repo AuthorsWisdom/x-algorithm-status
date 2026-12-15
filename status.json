@@ -1,10 +1,27 @@
 {
-  "checked_at": "2026-12-14T03:02:37.000Z",
-  "label": "DEC 13, 2026",
-  "commit": "0045f53",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/0045f531483f4797cfba9f326aa1faec5931761d",
-  "sync": "2026-12-10T16:00:53Z",
-  "headline_moved": [],
+  "checked_at": "2026-12-15T09:18:58.351Z",
+  "label": "DEC 15, 2026",
+  "commit": "613091d",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/613091db2800fe843e3a3957eb3edf44e71215aa",
+  "sync": "2026-12-14T16:00:36Z",
+  "headline_moved": [
+    {
+      "date": "2026-12-15",
+      "commit": "613091d",
+      "name": "NotInterestedWeight",
+      "from": -55.72,
+      "to": -61.8,
+      "label": "Not interested"
+    },
+    {
+      "date": "2026-12-15",
+      "commit": "613091d",
+      "name": "QuoteWeight",
+      "from": 5,
+      "to": 7,
+      "label": "Quote posts"
+    }
+  ],
   "helps": [
     {
       "name": "ShareViaCopyLinkWeight",
@@ -19,7 +36,7 @@
     {
       "name": "QuoteWeight",
       "label": "Quote post",
-      "value": 5
+      "value": 7
     },
     {
       "name": "FollowAuthorWeight",
@@ -56,7 +73,7 @@
     {
       "name": "NotInterestedWeight",
       "label": "Not interested",
-      "value": -55.72
+      "value": -61.8
     },
     {
       "name": "BlockAuthorWeight",
@@ -65,6 +82,15 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-15",
+      "commit": "613091d",
+      "name": "QuoteWeight",
+      "from": 5,
+      "to": 7,
+      "label": "Quote posts",
+      "up": true
+    },
     {
       "date": "2026-11-18",
       "commit": "9081b33",
@@ -75,6 +101,15 @@
       "up": true
     },
     {
+      "date": "2026-12-15",
+      "commit": "613091d",
+      "name": "NotInterestedWeight",
+      "from": -55.72,
+      "to": -61.8,
+      "label": "Not interested",
+      "up": false
+    },
+    {
       "date": "2026-12-02",
       "commit": "134239e",
       "name": "NotInterestedWeight",
@@ -82,30 +117,12 @@
       "to": -55.72,
       "label": "Not interested",
       "up": false
-    },
-    {
-      "date": "2026-11-14",
-      "commit": "590f392",
-      "name": "ShareViaCopyLinkWeight",
-      "from": 20,
-      "to": 0,
-      "label": "Copy-link shares",
-      "up": false
-    },
-    {
-      "date": "2026-11-05",
-      "commit": "021afa4",
-      "name": "VideoOpenWeight",
-      "from": 0.02,
-      "to": 0,
-      "label": "Video opens",
-      "up": false
     }
   ],
-  "since": "Nov 5",
+  "since": "Dec 2",
   "headline": {
     "ReplyWeight": 5,
-    "QuoteWeight": 5,
+    "QuoteWeight": 7,
     "ShareViaDmWeight": 5,
     "ShareViaCopyLinkWeight": 20,
     "ShareWeight": 2.118,
@@ -117,7 +134,7 @@
     "PhotoExpandWeight": 0.05,
     "VideoOpenWeight": 0,
     "ProfileClickWeight": 0,
-    "NotInterestedWeight": -55.72,
+    "NotInterestedWeight": -61.8,
     "MuteAuthorWeight": -58.8,
     "BlockAuthorWeight": -31.2,
     "ReportWeight": -234,
