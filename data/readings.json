@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-16T05:28:30.805Z",
-  "sync": "2026-12-14T16:00:36Z",
-  "commit": "613091d",
-  "commit_date": "2026-12-15",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/613091db2800fe843e3a3957eb3edf44e71215aa",
+  "read_at": "2026-12-16T20:40:25.130Z",
+  "sync": "2026-12-15T16:00:45Z",
+  "commit": "716b683",
+  "commit_date": "2026-12-16",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/716b683178296a7b109de7c3b16273d7d2ebb040",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -67,7 +67,7 @@
     },
     "ShadowTrafficPhoenixClusterRates": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_rates",
-      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment9Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0.3\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
+      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment9Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment20Fou:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterAggregationTypes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_aggregation_types",
@@ -1013,6 +1013,10 @@
       "key": "rust_home_mixer_exclude_served_tweet_ids_number",
       "value": 100
     },
+    "EnableCrossPlatformServedIds": {
+      "key": "rust_home_mixer_enable_cross_platform_served_ids",
+      "value": false
+    },
     "EnableJetfuelFrames": {
       "key": "rust_home_mixer_enable_jetfuel_frames",
       "value": false
@@ -1140,6 +1144,10 @@
     "EnableVideoCarouselSeenFilter": {
       "key": "rust_home_mixer_enable_video_carousel_seen_filter",
       "value": true
+    },
+    "EnableCrossAccountSeenFilter": {
+      "key": "rust_home_mixer_enable_cross_account_seen_filter",
+      "value": false
     },
     "EnableVideoCarouselTakeFromFeed": {
       "key": "rust_home_mixer_enable_video_carousel_take_from_feed",
