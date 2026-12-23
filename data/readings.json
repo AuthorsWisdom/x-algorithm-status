@@ -1,9 +1,9 @@
 {
-  "read_at": "2026-12-22T18:37:40.054Z",
-  "sync": "2026-12-17T16:00:32Z",
-  "commit": "706805e",
-  "commit_date": "2026-12-18",
-  "commit_url": "https://github.com/xai-org/x-algorithm/commit/706805eb64838b32149655d53aad106794f71122",
+  "read_at": "2026-12-23T18:32:11.590Z",
+  "sync": "2026-12-22T16:00:30Z",
+  "commit": "7e15606",
+  "commit_date": "2026-12-23",
+  "commit_url": "https://github.com/xai-org/x-algorithm/commit/7e15606a396122627075f34345461fa9090c8ac2",
   "values": {
     "PhoenixMaxResults": {
       "key": "rust_home_mixer_phoenix_max_results",
@@ -67,11 +67,11 @@
     },
     "ShadowTrafficPhoenixClusterRates": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_rates",
-      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0\".to_string(),\n        \"Experiment9Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
+      "value": "vec![\n        \"Experiment12Fou:0.3\".to_string(),\n        \"Experiment18Fou:0.3\".to_string(),\n        \"Experiment19Fou:0.3\".to_string(),\n        \"Experiment9Fou:0\".to_string(),\n        \"Experiment22Fou:0.3\".to_string(),\n        \"Experiment23Fou:0.3\".to_string(),\n        \"Experiment24Fou:0.3\".to_string(),\n        \"Experiment25Fou:0.3\".to_string(),\n        \"Experiment26Fou:0.3\".to_string(),\n        \"Experiment27Fou:0\".to_string(),\n        \"Experiment28Fou:0.3\".to_string(),\n        \"Experiment29Fou:0.3\".to_string(),\n        \"Experiment8Memy04:0.3\".to_string(),\n        \"Experiment9Memy04:0.3\".to_string(),\n        \"Experiment21Fou:0.3\".to_string(),\n        \"Experiment4Fou:0\".to_string(),\n        \"Experiment13Fou:0\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterAggregationTypes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_aggregation_types",
-      "value": "vec![\"Experiment16Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION\".to_string()]"
+      "value": "vec![\n        \"Experiment16Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION\".to_string(),\n        \"Experiment5Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION_ALL_COVERED_FT_HISTORY\".to_string(),\n        \"Experiment23Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION_ALL_COVERED_FT_HISTORY\".to_string(),\n        \"Experiment28Fou:DENSE_WITH_LONG_DWELL_HOME_EXCURSION_ALL_COVERED_FT_HISTORY\".to_string()\n    ]"
     },
     "ShadowTrafficPhoenixClusterFollowedUsersSizes": {
       "key": "rust_home_mixer_shadow_traffic_phoenix_cluster_followed_users_sizes",
@@ -485,6 +485,10 @@
       "key": "rust_home_mixer_vm_ranker_send_engagement_ineligible",
       "value": true
     },
+    "VMRankerPropagateQuotedPromotesShares": {
+      "key": "rust_home_mixer_vm_ranker_propagate_quoted_promotes_shares",
+      "value": false
+    },
     "VMRankerNegativityDemotionEnabled": {
       "key": "rust_home_mixer_vm_ranker_negativity_demotion_enabled",
       "value": false
@@ -741,6 +745,10 @@
       "key": "rust_home_mixer_new_user_min_engagement_filter_max_account_age_secs",
       "value": 1800
     },
+    "NewUserMinEngagementFilterMaxScoringSeqLength": {
+      "key": "rust_home_mixer_new_user_min_engagement_filter_max_scoring_seq_length",
+      "value": 0
+    },
     "EnableNewUserSoftNsfwFilter": {
       "key": "rust_home_mixer_enable_new_user_soft_nsfw_filter",
       "value": false
@@ -756,10 +764,6 @@
     "EnableNonNsfwConsumerSoftNsfwFilter": {
       "key": "rust_home_mixer_enable_non_nsfw_consumer_soft_nsfw_filter",
       "value": false
-    },
-    "NewUserMinEngagementFilterMaxResurrectionAgeSecs": {
-      "key": "rust_home_mixer_new_user_min_engagement_filter_max_resurrection_age_secs",
-      "value": 1800
     },
     "EnableEngagementCountsHydration": {
       "key": "rust_home_mixer_enable_engagement_counts_hydration",
@@ -851,15 +855,15 @@
     },
     "AdsUserStateKeepPct": {
       "key": "rust_home_mixer_ads_user_state_keep_pct",
-      "value": "vec![]"
+      "value": "vec![100, 100, 100, 100, 100, 100, 86, 86]"
     },
     "AdsUserStateSpacing": {
       "key": "rust_home_mixer_ads_user_state_spacing",
-      "value": "vec![]"
+      "value": "vec![0, 0, 0, 0, 0, 0, 3, 3]"
     },
     "AdsUserStateFirstAdAfterPosts": {
       "key": "rust_home_mixer_ads_user_state_first_ad_after_posts",
-      "value": "vec![]"
+      "value": "vec![0, 5, 5, 5, 5, 5, 0, 0]"
     },
     "AdsPageScoreKeepPct": {
       "key": "rust_home_mixer_ads_page_score_keep_pct",
@@ -980,6 +984,18 @@
     "TeacherTtlSeconds": {
       "key": "rust_home_mixer_teacher_ttl_seconds",
       "value": 10800
+    },
+    "ServedPostHeadOutputsSlots": {
+      "key": "rust_home_mixer_served_post_head_outputs_slots",
+      "value": "vec![]"
+    },
+    "ServedPostHeadOutputsWindowSeconds": {
+      "key": "rust_home_mixer_served_post_head_outputs_window_seconds",
+      "value": 86400
+    },
+    "ServedPostHeadOutputsMaxPages": {
+      "key": "rust_home_mixer_served_post_head_outputs_max_pages",
+      "value": 300
     },
     "EnableUrtMigrationComponents": {
       "key": "rust_home_mixer_enable_urt_migration_components",
@@ -1123,7 +1139,7 @@
     },
     "VideoCarouselSemanticIdDedupeLevels": {
       "key": "rust_home_mixer_video_carousel_semantic_id_dedupe_levels",
-      "value": 3
+      "value": 1
     },
     "EnableVideoCarouselEmbeddingDedupe": {
       "key": "rust_home_mixer_enable_video_carousel_embedding_dedupe",
@@ -1273,9 +1289,21 @@
       "key": "rust_home_mixer_enable_fair_share_ranking",
       "value": true
     },
+    "LicensedGamblingForYouFilterEnabled": {
+      "key": "licensed_gambling_for_you_filter_enabled",
+      "value": false
+    },
+    "LicensedGamblingUserIds": {
+      "key": "licensed_gambling_user_ids",
+      "value": "vec![\n        22443063,            // @betright\n        23545675,            // @Betfair_Aus\n        26218981,            // @UNIBETAustralia\n        29610999,            // @sportsbetcomau\n        56934476,            // @tabcomau\n        133160634,           // @PlayUp_AU\n        921960170,           // @PalmerbetAU\n        1024420969,          // @bet365_aus\n        1069697016,          // @TAB_touch\n        1634885394,          // @ladbrokescomau\n        3091405494,          // @CrownBet\n        3354476293,          // @betr_au\n        4302844282,          // @Mintbet\n        4795741999,          // @DraftstarsAU\n        746248533699788800,  // @pointsbetcomau\n        845785598619107328,  // @picklebet\n        877656023636389893,  // @NedsAus\n        1067999707262119936, // @JimmyBetAU\n        1143808072344723456, // @betdogsau\n        1178836750648500224, // @BetDeluxeAU\n        1263674495484583936, // @realbookieau\n        1362260597228773377, // @BetNationau\n        1400408724821315589, // @dabblecomau\n        1430160865110732805, // @punt123bet\n        1456393890286632960, // @BossBetau\n        1514037840937906176, // @colossalbet\n        1519536049038721024, // @swiftbetcomau\n        1528646507087691776, // @BaggyBetAU\n        1549565064382152704, // @ReadyBetAus\n        1607953780485808128, // @LIGHTNINGBETAU\n        1622830510061031426, // @OKEBET_AU\n        1626408874625622016, // @WellBet_AU\n        1626429310151327744, // @QuestBet_AU\n        1628248153320476672, // @SurgeAus\n        1628249357442228224, // @NoisyBet\n        1635428225680818178, // @BetGalaxy_AU\n        1689802597551792129, // @Alpha_BetAU\n        1701791305519804416, // @DabbleFantasy\n        1756135036561371136, // @Betfocusau\n        1788056620200767488, // @StarSportsau\n        1871348450983550976, // @next2go_au\n        1909079567341588480, // @betbuzzau\n        1922466586230980609, // @BETMAX_AU\n        1927636637539860480, // @dabblecouk\n        1964848758178676736, // @RipperBetAU\n        1972456867336237056, // @BetDragonAU\n        1977610827512557568, // @getponybet\n        1980179737525071873, // @PuntX_au\n        1987502493589524480, // @betitsocial\n        1990639095392186369, // @gotheearlycrow\n        2013531795372023808, // @knucklebet\n        2070013545748865026, // @InfomarketAU\n        2101938165091377152, // @ClubBetau\n        2112500680670040064, // @gamblr_au\n        2112502689573838848, // @upyago_au\n    ]"
+    },
     "FS_PATH": {
       "key": null,
       "value": "\"/usr/local/config/features/home-mixer/main/rust_home_mixer.yml\""
+    },
+    "REGULATORY_FS_DIR": {
+      "key": null,
+      "value": "\"/usr/local/config/features/regulatory/main\""
     },
     "FS_EXPERIMENT_EXCLUDED_USER_IDS_PARAM": {
       "key": null,
